@@ -10,6 +10,7 @@ const GAMES_DATA = {
     players: 'Single Player (Endless Rush)',
     platforms: 'Android',
     downloadUrl: 'https://play.google.com/store/apps/details?id=com.suraass.floodescape&pcampaignid=web_share',
+    privacyUrl: 'flood-escape-privacy-policy.html',
     description:
       'Flood Escape is a high-octane turbo jet ski arcade runner built with Flutter & HTML5 Canvas. Pilot your Neon Pulse jet ski through stormy canyon rapids, dodge river obstacles, and outrun a massive surging flood wave.',
     features: [
@@ -176,6 +177,7 @@ const modalDesc = document.getElementById('modalDesc');
 const modalSpecs = document.getElementById('modalSpecs');
 const modalFeatureList = document.getElementById('modalFeatureList');
 const modalDownloadBtn = document.getElementById('modalDownloadBtn');
+const modalPrivacyBtn = document.getElementById('modalPrivacyBtn');
 
 window.openGameModal = function (gameId) {
   const game = GAMES_DATA[gameId];
@@ -204,6 +206,15 @@ window.openGameModal = function (gameId) {
       modalDownloadBtn.removeAttribute('href');
       modalDownloadBtn.removeAttribute('target');
       modalDownloadBtn.removeAttribute('rel');
+    }
+  }
+  if (modalPrivacyBtn) {
+    if (game.privacyUrl) {
+      modalPrivacyBtn.href = game.privacyUrl;
+      modalPrivacyBtn.classList.remove('hidden');
+    } else {
+      modalPrivacyBtn.removeAttribute('href');
+      modalPrivacyBtn.classList.add('hidden');
     }
   }
 
