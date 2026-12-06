@@ -14,7 +14,7 @@
   --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   --radius-sm: 4px;
   --radius-md: 8px;
-  --nav-height: 76px;
+  --nav-height: 82px;
 }
 
 *,
@@ -93,22 +93,27 @@ button {
 }
 
 .brand-logo-img {
-  height: 54px;
-  width: auto;
-  object-fit: contain;
+  height: 64px;
+  width: 248px;
+  max-width: 260px;
+  object-fit: fill;
   display: block;
-  transition: opacity 0.2s ease;
+  filter: drop-shadow(0 0 10px rgba(0, 210, 255, 0.25));
+  transition: transform 0.2s ease, opacity 0.2s ease;
 }
 
 .brand:hover .brand-logo-img {
-  opacity: 0.9;
+  transform: scale(1.03);
+  opacity: 0.95;
 }
 
 .footer-logo-img {
-  height: 68px;
-  width: auto;
-  object-fit: contain;
+  height: 74px;
+  width: 280px;
+  max-width: 100%;
+  object-fit: fill;
   display: block;
+  filter: drop-shadow(0 0 12px rgba(0, 210, 255, 0.22));
 }
 
 .nav-links {
@@ -1210,7 +1215,7 @@ main {
 
 @media (max-width: 720px) {
   :root {
-    --nav-height: 64px;
+    --nav-height: 68px;
   }
 
   .container,
@@ -1220,7 +1225,9 @@ main {
   }
 
   .brand-logo-img {
-    height: 44px;
+    height: 48px;
+    width: 178px;
+    max-width: 185px;
   }
 
   .nav-links {
