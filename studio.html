@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Studio — About SURAASS Games</title>
+  <meta name="description" content="About SURAASS Studio — crafting responsive, high-energy Android games including Flood Escape and Ludo Empire." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=7" />
+</head>
+<body>
+  <!-- Top Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand" aria-label="SURAASS Home">
+        <img src="assets/suraass-logo.png" alt="SURAASS" class="brand-logo-img" />
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-tab">Home</a>
+        <a href="games.html" class="nav-tab">
+          Games
+          <span class="nav-badge">2</span>
+        </a>
+        <a href="newsletter.html" class="nav-tab">Newsletter</a>
+        <a href="studio.html" class="nav-tab active">Studio</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-hero">
+      <div class="container">
+        <span class="section-eyebrow">ABOUT SURAASS</span>
+        <h1 class="page-title">Play Beyond Limits</h1>
+        <p class="page-desc">SURAASS is an independent digital entertainment studio crafting responsive, high-energy Android games.</p>
+      </div>
+    </div>
+
+    <section class="container section">
+      <div class="studio-pillars">
+        <div class="pillar-card">
+          <div class="pillar-icon">⚡</div>
+          <h3>Instant Accessibility</h3>
+          <p>Designed for smooth performance and responsive touch controls on Android devices.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-icon">🎮</div>
+          <h3>Tight Gameplay Loops</h3>
+          <p>Whether racing ahead of a surging flood or rolling 3D physics dice, every moment feels crisp and rewarding.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-icon">🌐</div>
+          <h3>Built for Players</h3>
+          <p>Crafted around arcade replays, tactical AI challenges, and local Pass &amp; Play competition.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="studio-banner">
+      <div class="container studio-banner-inner">
+        <div class="studio-banner-text">
+          <span class="section-eyebrow">OUR LINEUP</span>
+          <h2>Built for Thrill Seekers &amp; Strategists</h2>
+          <p>Explore our flagship Android games — from turbo jet ski survival in Flood Escape to 3D board strategy in Ludo Empire.</p>
+          <div class="hero-cta" style="margin-top: 22px;">
+            <a href="flood-escape.html" class="btn btn-primary">Flood Escape</a>
+            <a href="ludo-empire.html" class="btn btn-outline">Ludo Empire</a>
+          </div>
+        </div>
+        <div class="studio-stats">
+          <div class="stat-box">
+            <span class="stat-num">2</span>
+            <span class="stat-label">Flagship Titles</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num">Android</span>
+            <span class="stat-label">Mobile Ready</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num">60 FPS</span>
+            <span class="stat-label">Smooth Action</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <img src="assets/suraass-logo.png" alt="SURAASS" class="footer-logo-img" />
+        </div>
+        <p>Official home of <strong>Flood Escape</strong> and <strong>Ludo Empire</strong>. Crafted for players everywhere.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Games</h4>
+        <ul>
+          <li><a class="footer-link" href="flood-escape.html">Flood Escape</a></li>
+          <li><a class="footer-link" href="ludo-empire.html">Ludo Empire</a></li>
+          <li><a class="footer-link" href="games.html">All Games</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a class="footer-link" href="studio.html">About Studio</a></li>
+          <li><a class="footer-link" href="newsletter.html">Newsletter</a></li>
+          <li><a class="footer-link" href="flood-escape-privacy-policy.html">Flood Escape Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Subscribe to SURAASS</h4>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Enter your email" required aria-label="Email for newsletter" />
+          <button type="submit" class="btn btn-primary btn-sm">Join</button>
+        </form>
+        <p class="newsletter-msg hidden" id="newsletterMsg">Thanks for subscribing to SURAASS updates!</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom container">
+      <p>&copy; 2026 SURAASS Games. All rights reserved.</p>
+      <div class="footer-legal">
+        <a class="footer-link" href="flood-escape-privacy-policy.html">Privacy Policy</a>
+        <span>Terms of Use</span>
+        <span>Support</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js?v=7"></script>
+</body>
+</html>

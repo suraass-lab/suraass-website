@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ludo Empire — 3D Board &amp; Strategy | SURAASS</title>
+  <meta name="description" content="Ludo Empire (v1.0.0) by SURAASS. High-fidelity 3D Ludo board game with physics tumbling dice, custom token skins, tactical AI bots, and Pass &amp; Play for Android." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=6" />
+  <style>
+    .game-page-specs {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      margin-bottom: 36px;
+    }
+
+    .game-spec-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 22px 24px;
+      transition: border-color 0.2s ease;
+    }
+
+    .game-spec-card:hover {
+      border-color: #3a3a3a;
+    }
+
+    .game-spec-card .spec-label {
+      margin-bottom: 6px;
+    }
+
+    .game-spec-card .spec-value {
+      font-size: 1.15rem;
+      color: var(--accent-gold);
+    }
+
+    .game-overview-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .overview-box {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .overview-box h2 {
+      font-family: var(--font-display);
+      font-size: 1.7rem;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    .overview-box p {
+      color: #d4d4d4;
+      margin-bottom: 24px;
+      line-height: 1.7;
+    }
+
+    .feature-list {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+    }
+
+    .feature-list li {
+      padding: 13px 16px;
+      background: #141414;
+      border: 1px solid var(--border-subtle);
+      border-left: 3px solid var(--accent-gold);
+      border-radius: var(--radius-sm);
+      color: #e5e5e5;
+      font-size: 0.94rem;
+    }
+
+    .artwork-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .artwork-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .artwork-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+    }
+
+    .icon-showcase {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 22px 24px;
+      flex: 1;
+    }
+
+    .icon-showcase-left {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .icon-showcase img {
+      width: 78px;
+      height: 78px;
+      border-radius: 16px;
+      border: 1px solid #333333;
+      background: #000000;
+      object-fit: contain;
+      padding: 8px;
+      flex-shrink: 0;
+    }
+
+    .icon-showcase h3 {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .icon-showcase p {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    @media (max-width: 960px) {
+      .game-overview-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .game-page-specs {
+        grid-template-columns: 1fr;
+      }
+
+      .overview-box {
+        padding: 22px;
+      }
+
+      .icon-showcase {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .icon-showcase .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Top Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand" aria-label="SURAASS Home">
+        <img src="assets/suraass-logo.png" alt="SURAASS" class="brand-logo-img" />
+      </a>
+      <a href="index.html" class="btn btn-outline btn-sm">← Back to SURAASS</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Rockstar-Style Split Hero for Ludo Empire -->
+    <section class="hero-carousel" aria-label="Ludo Empire Hero">
+      <div class="hero-slides">
+        <article class="hero-slide active">
+          <div class="hero-media">
+            <div class="hero-bg" style="background-image: url('assets/ludo-empire.jpg');"></div>
+          </div>
+          <div class="hero-panel">
+            <span class="hero-eyebrow">3D Board &amp; Strategy</span>
+            <h1 class="hero-title">LUDO EMPIRE</h1>
+            <p class="hero-subtitle">
+              High-fidelity 3D Ludo with physics tumbling dice, custom token skins, tactical AI bots, and 2–4 player Pass &amp; Play.
+            </p>
+            <div class="hero-meta">
+              <span class="meta-pill">v1.0.0</span>
+              <span class="meta-pill">2–4 Players</span>
+              <span class="meta-pill">Android</span>
+            </div>
+            <div class="hero-cta">
+              <button type="button" class="btn btn-gold btn-lg">Coming Soon</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Game Details & Overview -->
+    <section class="section container">
+      <div class="game-page-specs">
+        <div class="game-spec-card">
+          <span class="spec-label">Version</span>
+          <span class="spec-value">v1.0.0</span>
+        </div>
+        <div class="game-spec-card">
+          <span class="spec-label">Players</span>
+          <span class="spec-value">2 – 4 Players (AI &amp; Pass &amp; Play)</span>
+        </div>
+        <div class="game-spec-card">
+          <span class="spec-label">Platform</span>
+          <span class="spec-value">Android</span>
+        </div>
+      </div>
+
+      <div class="game-overview-grid">
+        <div class="overview-box">
+          <div>
+            <span class="section-eyebrow">ABOUT THE GAME</span>
+            <h2>Ludo Empire — 3D Royal Board Strategy</h2>
+            <p>
+              Ludo Empire is a modern, high-fidelity Ludo game developed by SURAASS with a Unity-style Three.js 3D WebGL engine, procedural Web Audio synthesizer, authentic international Ludo rules, tactical AI bots, and local Pass &amp; Play multiplayer.
+            </p>
+          </div>
+          <div>
+            <span class="section-eyebrow">KEY FEATURES</span>
+            <ul class="feature-list">
+              <li>3D procedural 15×15 board with golden star sanctuaries &amp; tumbling 3D physics dice</li>
+              <li>4 custom token skins: Royal Crown, Cyber Gem, Armored Knight &amp; Neon Pulse</li>
+              <li>Tactical AI Autoplayer (Casual, Smart, Master) &amp; 2–4 player Pass &amp; Play</li>
+              <li>3D Isometric &amp; 2D Top-Down camera modes with 100% offline Web Audio SFX</li>
+            </ul>
+          </div>
+        </div>
+
+        <aside class="artwork-stack" aria-label="Ludo Empire Artwork">
+          <div class="artwork-card">
+            <img src="assets/ludo-empire.jpg" alt="Ludo Empire Official Artwork" />
+          </div>
+
+          <div class="artwork-card icon-showcase">
+            <div class="icon-showcase-left">
+              <img src="assets/suraass-logo.png" alt="SURAASS Ludo Empire" />
+              <div>
+                <h3>Ludo Empire for Android</h3>
+                <p>Experience 3D Ludo with AI bots and Pass &amp; Play.</p>
+              </div>
+            </div>
+            <button type="button" class="btn btn-gold btn-sm">Coming Soon</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-bottom container">
+      <p>&copy; 2026 SURAASS Games. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="index.html" class="footer-link">SURAASS Home</a>
+        <a href="flood-escape.html" class="footer-link">Flood Escape</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

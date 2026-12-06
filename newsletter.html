@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Newsletter — Ludo Empire Coming Jan 2027 | SURAASS</title>
+  <meta name="description" content="SURAASS Newsletter: Ludo Empire is coming this January 2027 for players to play and enjoy on Android." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=7" />
+  <style>
+    .featured-announcement {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    }
+
+    .announcement-media {
+      position: relative;
+      min-height: 360px;
+      background: #000000;
+    }
+
+    .announcement-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .announcement-body {
+      padding: 36px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 18px;
+    }
+
+    .announcement-body h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.8rem, 2.8vw, 2.4rem);
+      line-height: 1.1;
+      text-transform: uppercase;
+      color: #ffffff;
+    }
+
+    .announcement-lead {
+      color: #e5e5e5;
+      font-size: 1.02rem;
+      line-height: 1.65;
+    }
+
+    .announcement-specs {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .announcement-spec {
+      background: #141414;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+    }
+
+    .announcement-spec .spec-label {
+      font-size: 0.68rem;
+      margin-bottom: 3px;
+    }
+
+    .announcement-spec .spec-value {
+      font-size: 0.88rem;
+      color: var(--accent-gold);
+    }
+
+    .announcement-features {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+    }
+
+    .announcement-features li {
+      padding: 10px 12px;
+      background: #141414;
+      border: 1px solid var(--border-subtle);
+      border-left: 3px solid var(--accent-gold);
+      border-radius: var(--radius-sm);
+      color: #d4d4d4;
+      font-size: 0.88rem;
+    }
+
+    .announcement-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 4px;
+    }
+
+    .subscribe-banner {
+      margin-top: 48px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+
+    .subscribe-copy {
+      max-width: 520px;
+    }
+
+    .subscribe-copy h2 {
+      font-family: var(--font-display);
+      font-size: 1.7rem;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .subscribe-copy p {
+      color: var(--text-secondary);
+      font-size: 0.94rem;
+    }
+
+    .subscribe-form-wrap {
+      width: 100%;
+      max-width: 420px;
+    }
+
+    .subscribe-form-wrap .newsletter-form {
+      display: flex;
+      gap: 10px;
+    }
+
+    .subscribe-form-wrap input {
+      padding: 12px 14px;
+    }
+
+    @media (max-width: 960px) {
+      .featured-announcement {
+        grid-template-columns: 1fr;
+      }
+
+      .announcement-media {
+        min-height: 240px;
+        aspect-ratio: 16 / 9;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .announcement-body {
+        padding: 22px;
+      }
+
+      .announcement-specs {
+        grid-template-columns: 1fr;
+      }
+
+      .announcement-actions .btn {
+        width: 100%;
+      }
+
+      .subscribe-banner {
+        padding: 24px 20px;
+      }
+
+      .subscribe-form-wrap .newsletter-form {
+        flex-direction: column;
+      }
+
+      .subscribe-form-wrap .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Top Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand" aria-label="SURAASS Home">
+        <img src="assets/suraass-logo.png" alt="SURAASS" class="brand-logo-img" />
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-tab">Home</a>
+        <a href="games.html" class="nav-tab">
+          Games
+          <span class="nav-badge">2</span>
+        </a>
+        <a href="newsletter.html" class="nav-tab active">Newsletter</a>
+        <a href="studio.html" class="nav-tab">Studio</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-hero">
+      <div class="container">
+        <span class="section-eyebrow">OFFICIAL ANNOUNCEMENT</span>
+        <h1 class="page-title">Newsletter</h1>
+        <p class="page-desc">Ludo Empire is coming this January 2027 for players to play and enjoy on Android.</p>
+      </div>
+    </div>
+
+    <section class="container section">
+      <article class="featured-announcement">
+        <div class="announcement-media">
+          <img src="assets/ludo-empire.jpg" alt="Ludo Empire — Coming January 2027" />
+        </div>
+
+        <div class="announcement-body">
+          <div>
+            <span class="section-eyebrow">COMING JANUARY 2027 • ANDROID</span>
+            <h2>Ludo Empire Arrives This Jan 2027</h2>
+          </div>
+
+          <p class="announcement-lead">
+            <strong>Ludo Empire</strong> is coming this <strong>January 2027</strong> for its players to play and enjoy! Built by SURAASS with a Unity-style Three.js 3D WebGL engine, authentic international Ludo rules, physics tumbling dice, tactical AI bots, and local Pass &amp; Play multiplayer.
+          </p>
+
+          <div class="announcement-specs">
+            <div class="announcement-spec">
+              <span class="spec-label">Launch</span>
+              <span class="spec-value">Jan 2027</span>
+            </div>
+            <div class="announcement-spec">
+              <span class="spec-label">Players</span>
+              <span class="spec-value">2–4 Players</span>
+            </div>
+            <div class="announcement-spec">
+              <span class="spec-label">Platform</span>
+              <span class="spec-value">Android</span>
+            </div>
+          </div>
+
+          <ul class="announcement-features">
+            <li>3D procedural 15×15 board with golden star sanctuaries &amp; tumbling 3D physics dice</li>
+            <li>4 custom token skins: Royal Crown, Cyber Gem, Armored Knight &amp; Neon Pulse</li>
+            <li>Tactical AI Autoplayer (Casual, Smart, Master) &amp; 2–4 player Pass &amp; Play</li>
+            <li>3D Isometric &amp; 2D Top-Down camera modes with 100% offline Web Audio SFX</li>
+          </ul>
+
+          <div class="announcement-actions">
+            <a href="ludo-empire.html" class="btn btn-gold">Explore Ludo Empire</a>
+            <button type="button" class="btn btn-outline">Coming Soon — Jan 2027</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Subscribe Banner -->
+      <div class="subscribe-banner">
+        <div class="subscribe-copy">
+          <span class="section-eyebrow">LAUNCH NOTIFICATIONS</span>
+          <h2>Get Notified for Jan 2027</h2>
+          <p>Subscribe to receive the official launch alert as soon as Ludo Empire goes live for Android players.</p>
+        </div>
+        <div class="subscribe-form-wrap">
+          <form class="newsletter-form" id="newsletterPageForm">
+            <input type="email" placeholder="Enter your email" required aria-label="Email for newsletter" />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+          <p class="newsletter-msg hidden" id="newsletterPageMsg">You're subscribed! We'll notify you when Ludo Empire launches in Jan 2027.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-bottom container">
+      <p>&copy; 2026 SURAASS Games. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="index.html" class="footer-link">SURAASS Home</a>
+        <a href="games.html" class="footer-link">Games</a>
+        <a href="studio.html" class="footer-link">Studio</a>
+        <a href="flood-escape-privacy-policy.html" class="footer-link">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js?v=7"></script>
+  <script>
+    document.getElementById('newsletterPageForm')?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('newsletterPageMsg')?.classList.remove('hidden');
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>

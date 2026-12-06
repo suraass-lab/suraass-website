@@ -122,6 +122,7 @@ button {
   position: relative;
   height: 100%;
   padding: 0 18px;
+  text-decoration: none;
   font-family: var(--font-body);
   font-size: 0.92rem;
   font-weight: 600;
@@ -500,6 +501,7 @@ main {
   font-size: 0.9rem;
   font-weight: 700;
   color: #ffffff;
+  text-decoration: none;
   padding-bottom: 4px;
   border-bottom: 3px solid var(--accent-gold);
   transition: color 0.2s;
