@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=10" />
+  <link rel="stylesheet" href="styles.css?v=12" />
   <style>
     .featured-announcement {
       background: var(--bg-surface);
@@ -21,6 +21,7 @@
 
     .announcement-media {
       position: relative;
+      min-width: 0;
       min-height: 360px;
       background: #000000;
     }
@@ -33,6 +34,7 @@
     }
 
     .announcement-body {
+      min-width: 0;
       padding: 36px;
       display: flex;
       flex-direction: column;
@@ -145,11 +147,12 @@
 
     @media (max-width: 960px) {
       .featured-announcement {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
       }
 
       .announcement-media {
-        min-height: 240px;
+        min-height: 0;
+        width: 100%;
         aspect-ratio: 16 / 9;
       }
     }
@@ -284,7 +287,13 @@
   <footer class="footer">
     <div class="footer-bottom container">
       <p>&copy; 2026 SURAASS Games. All rights reserved.</p>
-      <div class="footer-legal">
+      <div class="footer-legal" style="align-items: center;">
+        <span class="follow-us-inline">
+          <span class="follow-us-label">Follow Us On</span>
+          <a href="https://www.instagram.com/suraassgames?utm_source=qr&amp;hvrq=Yml1ZDk0ajhuYmts" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Follow SURAASS on Instagram" title="Follow SURAASS on Instagram">
+            <img src="assets/instagram-icon.png" alt="Instagram" />
+          </a>
+        </span>
         <a href="index.html" class="footer-link">SURAASS Home</a>
         <a href="games.html" class="footer-link">Games</a>
         <a href="studio.html" class="footer-link">Studio</a>
